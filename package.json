@@ -1,0 +1,16 @@
+{
+  "name": "ai-exam-coach-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static web app bundle (React UMD + Babel) — serve from the `web-app` folder.",
+  "scripts": {
+    "start": "npx serve -s .",
+    "preview": "npx http-server -c-1 -p 5000 .",
+    "deploy:vercel": "npx vercel --prod",
+    "deploy:netlify": "npx netlify deploy --prod --dir=.",
+    "deploy:gh-pages": "echo \"Use GitHub Pages via repo settings or GitHub Actions; see README.md\""
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
